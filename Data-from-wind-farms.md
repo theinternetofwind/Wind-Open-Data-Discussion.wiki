@@ -1,4 +1,8 @@
-# 1.0 WINDFARM DATA
+# 1.0 EXISTING STANDARDS
+
+Please find here a [[general list of the standards related to wind turbine data exchange|Existing-standards-on-Wind-turbine-data-exchange]]
+
+# 2.0 WINDFARM DATA
 
 Windfarm 
 * General infos (see Windfarm Locator database)
@@ -8,7 +12,7 @@ Windfarm
     * …..
     * Substation
 
-# 2.0 TURBINE DATA
+# 3.0 TURBINE DATA
 
 Each wind turbine has:
 * Unique ID
@@ -23,7 +27,7 @@ Each wind turbine has:
     * Continuous monitoring of vibrations
     * Rotor health monitoring
 
-# 3.0 WIND TURBINE DATA ACQUISITION SYSTEMS
+# 4.0 WIND TURBINE DATA ACQUISITION SYSTEMS
 
 Data acquisition systems installed on the wind turbines continuously monitor the parameters from all the sensors. These systems work at a defined sampling frequency and store the data every given sampling time period.
 In the table below most common values encountered.
@@ -35,9 +39,9 @@ In the table below most common values encountered.
 
 Output data from these systems are regular time series, indeed measurements are taken over regular sampling time period.
 
-## 3.1 SCADA 
+## 4.1 SCADA 
 
-### 3.1.1 SENSORS DATA
+### 4.1.1 SENSORS DATA
 
 Each series of sensors data has:
 
@@ -84,7 +88,7 @@ On the turbine n. 2 in the interval between "13/03/2011 0:10:00" and "13/03/2011
 
 ---
 
-### 3.1.2 ALARM DATA
+### 4.1.2 ALARM DATA
 
 Scada systems records also the status of the machine, alarms etc. Tables are provided by the manufacturers to explain status codes.
 
@@ -118,7 +122,7 @@ n7;		2012-11-06 09:40:54.000;	NULL;				97;		1
 
 ---
 
-### 3.1.3 SCADA DATA ANALYSTS QUERIES
+### 4.1.3 SCADA DATA ANALYSTS QUERIES
 
 A list of the most used data queries and statistics for scada data analysis follows:
 
@@ -129,11 +133,3 @@ A list of the most used data queries and statistics for scada data analysis foll
 | SENSORS DATA | SELECT SENSORS DATA ABOVE/BELOW THRESHOLD | |
 | SENSORS DATA | GROUP BY / RESAMPLING / DOWNSAMPLING | AGGREGATE FUNCTIONS: Count, Max , Min, Average, Stddev, percentile, hIstogram |
 | ALARMS | STATISTICS ON FREQUENCY AND DURATION | Frequency, duration. Anomalies on the historical trend, first appearance | 
-
-
-
-
-
-
-
-
