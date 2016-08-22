@@ -1,4 +1,4 @@
-Here under a general list about the wind turbine data exchange related standards.
+Here under a general list about the wind turbine data exchange related standards. [WIP]
 
 | NAME | TITLE | NOTES |
 | --- | --- | --- |
