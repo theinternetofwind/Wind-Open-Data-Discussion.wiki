@@ -1,5 +1,3 @@
-# Open discussion about Wind Turbine Data Exchange Standards.
-
 In 2004, the Danish Risø National Laboratory (actually DTU) pointed to a large
 Danish turbine owner whose control room needed seven different Scada
 applications, some of which could not even be installed on the same computer [1].
