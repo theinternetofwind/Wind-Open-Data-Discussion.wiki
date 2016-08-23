@@ -8,6 +8,7 @@ Here under a general list about the wind turbine data exchange related standards
 | FGW Guidelines | Global Service Protocol (GSP) , Zustands-Ereignis-Ursachen-Schlüssel für Erzeugungseinheiten (ZEUS), etc. | **460 €**  | [YES](http://www.wind-fgw.de/pdf/FGW%20Aufnahmeantrag.pdf) | [NO](http://www.wind-fgw.de/pdf/TR7_Rubric_D2_Rev%201_ST_EN_preview.pdf) | 
 
 Here under a list of useful documentation:
+
 | NAME | TITLE | NOTES | LINK |
 | --- | --- | --- | --- | 
 | ReliaWind Taxonomy | ReliaWind Document: Work Breakdown Structure (WBS), dated 10/06/2008. | --- | --- |
