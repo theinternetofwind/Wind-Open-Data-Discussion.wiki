@@ -1,3 +1,5 @@
+*Challenges in scada architecture evolved from real-time data to tackle performance yields and to steer, to a combined bidirectional real-time data to predict power, failures and allow control. A more and more smart wind turbine will require automated, integrated, control data exchange and distributed data handling to enable intercompany interaction.*
+
 # 1.0 EXISTING STANDARDS
 
 Please find here a [[general list of the standards related to wind turbine data exchange|Existing-standards-on-Wind-turbine-data-exchange]]
