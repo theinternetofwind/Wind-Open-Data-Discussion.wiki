@@ -7,12 +7,14 @@ Please find here a [[general list of the standards related to wind turbine data 
 # 2.0 WINDFARM DATA
 
 Windfarm 
-* General infos (see Windfarm Locator database)
+* General infos 
     * Turbine 1
     * Turbine 2
     * Turbine 3
     * …..
     * Substation
+
+**TO BE DONE** *standard wind farm taxonomy* 
 
 # 3.0 TURBINE DATA
 
@@ -29,6 +31,8 @@ Each wind turbine has:
     * Continuous monitoring of vibrations
     * Rotor health monitoring
 
+**TO BE DONE** *standard wind turbine components taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
+
 # 4.0 WIND TURBINE DATA ACQUISITION SYSTEMS
 
 Data acquisition systems installed on the wind turbines continuously monitor the parameters from all the sensors. These systems work at a defined sampling frequency and store the data every given sampling time period.
@@ -40,6 +44,8 @@ In the table below most common values encountered.
 | Sampling time period  | < 0.01 sec  | > 0.02 sec | > 0.2 sec | > 500 sec |
 
 Output data from these systems are regular time series, indeed measurements are taken over regular sampling time period.
+
+**TO BE DONE** *standard wind turbine DAQ taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
 
 ## 4.1 SCADA 
 
@@ -90,6 +96,8 @@ On the turbine n. 2 in the interval between "13/03/2011 0:10:00" and "13/03/2011
 
 ---
 
+**TO BE DONE** *standard wind turbine sensors taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]] 
+
 ### 4.1.2 ALARM DATA
 
 Scada systems records also the status of the machine, alarms etc. Tables are provided by the manufacturers to explain status codes.
@@ -124,6 +132,9 @@ n7;		2012-11-06 09:40:54.000;	NULL;				97;		1
 
 ---
 
+
+**TO BE DONE** *standard wind turbine Alarms taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
+
 ### 4.1.3 SCADA DATA ANALYSTS QUERIES
 
 A list of the most used data queries and statistics for scada data analysis follows:
@@ -135,3 +146,6 @@ A list of the most used data queries and statistics for scada data analysis foll
 | SENSORS DATA | SELECT SENSORS DATA ABOVE/BELOW THRESHOLD | |
 | SENSORS DATA | GROUP BY / RESAMPLING / DOWNSAMPLING | AGGREGATE FUNCTIONS: Count, Max , Min, Average, Stddev, percentile, hIstogram |
 | ALARMS | STATISTICS ON FREQUENCY AND DURATION | Frequency, duration. Anomalies on the historical trend, first appearance | 
+
+
+**TO BE DONE** *standard wind turbine data queries taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
