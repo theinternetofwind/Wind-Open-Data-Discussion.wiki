@@ -14,7 +14,7 @@ Windfarm
     * …..
     * Substation
 
-**TO BE DONE** *standard wind farm taxonomy* 
+**TO BE DONE** *standard wind farm components taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
 
 # 3.0 TURBINE DATA
 
