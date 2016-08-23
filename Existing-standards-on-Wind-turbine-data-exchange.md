@@ -6,5 +6,8 @@ Here under a general list about the wind turbine data exchange related standards
 | IEC 61850 | Communication networks and systems in substations; Power Quality Monitoring | **6,380 €** CHF@0.92€ | [YES](http://www.iec.ch/about/profile/funding.htm) | [NO](http://www.iec.ch/webstore/custserv/pdf/Licence.pdf) | 
 | RDS-PP® | Application Guideline Part 32: Wind Power Plants | **401,25 €**  | [YES](https://www.vgb.org/en/designation.html) | [NO](https://www.google.it/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwi_18TH4NfOAhWhB5oKHcCgAnYQFgghMAA&url=https%3A%2F%2Fwww.vgb.org%2Fvgbmultimedia%2FVGB_S_823_T32_EN_2012_02_03_Draft_Final1-p-5566.pdf&usg=AFQjCNFvpEW-mxk_6alC6ngXnSZVUW0m4w)| 
 | FGW Guidelines | Global Service Protocol (GSP) , Zustands-Ereignis-Ursachen-Schlüssel für Erzeugungseinheiten (ZEUS), etc. | **460 €**  | [YES](http://www.wind-fgw.de/pdf/FGW%20Aufnahmeantrag.pdf) | [NO](http://www.wind-fgw.de/pdf/TR7_Rubric_D2_Rev%201_ST_EN_preview.pdf) | 
-| DRI 080910 | GADS Wind Turbine Generation | --- | --- | --- | 
-| ReliaWind Taxonomy | ReliaWind Document: Work Breakdown Structure (WBS), dated 10/06/2008. | --- | --- | --- | 
+
+Here under a list of useful documentation:
+| NAME | TITLE | NOTES | LINK |
+| --- | --- | --- | --- | 
+| ReliaWind Taxonomy | ReliaWind Document: Work Breakdown Structure (WBS), dated 10/06/2008. | --- | --- |
