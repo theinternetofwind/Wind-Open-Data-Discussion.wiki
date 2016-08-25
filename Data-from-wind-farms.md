@@ -7,6 +7,7 @@ Please find here a [[general list of the standards related to wind turbine data 
 # 2.0 WINDFARM DATA
 
 Windfarm 
+* Unique ID 
 * General infos 
     * Turbine 1
     * Turbine 2
@@ -14,7 +15,11 @@ Windfarm
     * …..
     * Substation
 
-**TO BE DONE** *standard wind farm components taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
+**TO BE DONE** 
+* *standard wind farm components taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
+* Unique ID - https://www.ietf.org/rfc/rfc4122.txt
+
+
 
 # 3.0 TURBINE DATA
 
@@ -31,7 +36,9 @@ Each wind turbine has:
     * Continuous monitoring of vibrations
     * Rotor health monitoring
 
-**TO BE DONE** *standard wind turbine components taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
+**TO BE DONE** 
+* *standard wind turbine components taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
+* Unique ID - https://www.ietf.org/rfc/rfc4122.txt
 
 # 4.0 WIND TURBINE DATA ACQUISITION SYSTEMS
 
