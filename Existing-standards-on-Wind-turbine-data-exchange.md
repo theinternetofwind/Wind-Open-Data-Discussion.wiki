@@ -12,3 +12,5 @@ Here under a list of useful documentation:
 | NAME | TITLE | NOTES | LINK |
 | --- | --- | --- | --- | 
 | ReliaWind Taxonomy | ReliaWind Document: Work Breakdown Structure (WBS), dated 10/06/2008. | --- | --- |
+
+This wiki is provided under the linked [License and Terms of Use|LICENSE-WIKI].

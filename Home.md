@@ -18,3 +18,5 @@ Inspiring rules and process at [IETF Community](https://www.ietf.org/about/proce
 
 
 [1] Risø-R-1444(EN) CleverFarm® - A SuperSCADA system for wind farms
+
+This wiki is provided under the linked [License and Terms of Use|LICENSE-WIKI].
