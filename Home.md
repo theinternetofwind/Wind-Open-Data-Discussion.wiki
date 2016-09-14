@@ -10,7 +10,7 @@ technical solutions developed by the various manufacturers, operators,
 component and service providers, and companies contracted by wind-farm owners
 to directly market the energy they produce on the wholesale electricity market.
 
-We aim to an open free standard for wind industry. Please read our manifesto.
+We aim to an open free standard for wind industry. Please read [our manifesto](http://internetofwind.org).
 
 Further, please contribute to the discussion [[here|Data-from-wind-farms]].
 
