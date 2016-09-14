@@ -12,7 +12,7 @@ to directly market the energy they produce on the wholesale electricity market.
 
 We aim to an open free standard for wind industry. Please read [our manifesto](http://internetofwind.org).
 
-Further, please contribute to the discussion [[here|Data-from-wind-farms]].
+Further, check our public documents [[here|Data-from-wind-farms]].
 
 Inspiring rules and process at [IETF Community](https://www.ietf.org/about/process-docs.html)
 
