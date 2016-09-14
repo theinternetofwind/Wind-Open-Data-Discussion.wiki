@@ -156,6 +156,3 @@ A list of the most used data queries and statistics for scada data analysis foll
 
 
 **TO BE DONE** *standard wind turbine data queries taxonomy* [[ref. existing standards|Existing-standards-on-Wind-turbine-data-exchange]]
-
-
-This wiki is provided under the linked [License and Terms of Use|LICENSE-WIKI].
