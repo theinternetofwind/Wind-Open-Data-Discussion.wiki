@@ -1,4 +1,4 @@
-The content in this wiki is Copyright by Windstack IVS and its contributors released publicly under the terms of the [Creative Commons Attribution-ShareAlike License](http://creativecommons.org/licenses/by-sa/4.0/)
+The content in this wiki is Copyright by its contributors released publicly under the terms of the [Creative Commons Attribution-ShareAlike License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 Please find the list of contributors at this [link](contributors).
 
