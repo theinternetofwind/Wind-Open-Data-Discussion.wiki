@@ -12,4 +12,5 @@ Here under a list of useful documentation:
 | NAME | TITLE | NOTES | LINK |
 | --- | --- | --- | --- | 
 | ReliaWind Taxonomy | ReliaWind Document: Work Breakdown Structure (WBS), dated 10/06/2008. | --- | --- |
+| Detnet Requirements| Wind Park requirements for Detnet, July 7,2016 |Use case for deterministic nets|[text](https://tools.ietf.org/html/draft-vilajosana-detnet-windfarm-usecase-00)|
 
