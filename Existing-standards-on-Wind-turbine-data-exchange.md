@@ -20,3 +20,4 @@ Here under we collect a list of useful documentation (broadly related or non-sta
 | IETF RFC4919 | IPv6 over Low-Power Wireless Personal Area Networks (6LoWPANs): Overview, Assumptions, Problem Statement, and Goals | |  https://tools.ietf.org/html/rfc4919 |
 | IETF RFC6568 | Design and Application Spaces for IPv6 over Low-Power Wireless Personal Area Networks (6LoWPANs) | | https://tools.ietf.org/html/rfc6568 |
 | IETF ID-MODBUS | MODBUS Application Protocol | expired Internet Draft | https://www.ietf.org/archive/id/draft-dube-modbus-applproto-00.txt |
+| Intro-ISO9506 | Introduction to the Manufacturing Message Specification (MMS, ISO/IEC 9506) | third-party introduction to the standard -No Commercial use!| http://www.nettedautomation.com/standardization/ISO/TC184/SC5/WG2/mms_intro/ |
