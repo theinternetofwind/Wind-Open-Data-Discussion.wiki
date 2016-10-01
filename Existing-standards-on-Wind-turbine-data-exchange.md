@@ -17,3 +17,6 @@ Here under we collect a list of useful documentation (broadly related or non-sta
 | ReliaWind Taxonomy | ReliaWind Document: Work Breakdown Structure (WBS), dated 10/06/2008. | --- | --- |
 | Detnet Requirements| Wind Park requirements for Detnet, July 7,2016 |Use case for deterministic nets (IETF Internet Draft)|[text](https://tools.ietf.org/html/draft-vilajosana-detnet-windfarm-usecase-00)|
 | IETF RFC3339 | Date and Time on the Internet: Timestamps | profile of the ISO 8601 standard | https://www.ietf.org/rfc/rfc3339.txt |
+| IETF RFC4919 | IPv6 over Low-Power Wireless Personal Area Networks (6LoWPANs): Overview, Assumptions, Problem Statement, and Goals | |  https://tools.ietf.org/html/rfc4919 |
+| IETF RFC6568 | Design and Application Spaces for IPv6 over Low-Power Wireless Personal Area Networks (6LoWPANs) | | https://tools.ietf.org/html/rfc6568 |
+| IETF ID-MODBUS | MODBUS Application Protocol | expired Internet Draft | https://www.ietf.org/archive/id/draft-dube-modbus-applproto-00.txt |
