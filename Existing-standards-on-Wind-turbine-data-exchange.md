@@ -14,6 +14,7 @@ Here under we collect a list of useful documentation (broadly related or non-sta
 
 | NAME | TITLE | NOTES | LINK |
 | --- | --- | --- | --- | 
+| Implementation of the IEC in R | IEC 61400-12-1 | --- | https://github.com/nxNiederbacher/IEC61400-12-2 | 
 | Power Curve Working Group collaborative |  Tool for evaluating the power performance of wind turbines through power curve analysis.| http://www.pcwg.org/ | https://github.com/peterdougstuart/PCWG |
 | ReliaWind Taxonomy | ReliaWind Document: Work Breakdown Structure (WBS), dated 10/06/2008. | --- | --- |
 | Detnet Requirements| Wind Park requirements for Detnet, July 7,2016 |Use case for deterministic nets (IETF Internet Draft)|[text](https://tools.ietf.org/html/draft-vilajosana-detnet-windfarm-usecase-00)|
