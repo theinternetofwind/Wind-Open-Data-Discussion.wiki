@@ -14,10 +14,7 @@ Here under we collect a list of useful documentation (broadly related or non-sta
 
 | NAME | TITLE | NOTES | LINK |
 | --- | --- | --- | --- | 
-
 | Power Curve Working Group collaborative |  Tool for evaluating the power performance of wind turbines through power curve analysis.| http://www.pcwg.org/ | https://github.com/peterdougstuart/PCWG |
-
-
 | ReliaWind Taxonomy | ReliaWind Document: Work Breakdown Structure (WBS), dated 10/06/2008. | --- | --- |
 | Detnet Requirements| Wind Park requirements for Detnet, July 7,2016 |Use case for deterministic nets (IETF Internet Draft)|[text](https://tools.ietf.org/html/draft-vilajosana-detnet-windfarm-usecase-00)|
 | IETF RFC3339 | Date and Time on the Internet: Timestamps | profile of the ISO 8601 standard | [text](https://www.ietf.org/rfc/rfc3339.txt) |
